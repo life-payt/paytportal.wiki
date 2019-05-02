@@ -1,0 +1,4 @@
+### System keys and admin login
+The authentication module handles all the users across all the counties (tenants). It also handles the authorization keys for the services to connect to the PAYT Platform. The files are ready for usage as a demo, but in order to put into production some changes have to be made. Whether the Makefile or Dockefile is used to deploy the system, admin password and service keys have to be defined and added to the database.
+
+In order to do that, when the system starts for the first time, the 'auth' module creates those entries in the database (see line 94-97 in auth.py). The advice is when putting into production to change not only the values there, but also in the Makefile or Dockerfile, so that the services can connect to the RabbitMQ instance.
