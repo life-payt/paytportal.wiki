@@ -2,8 +2,8 @@
 Welcom to the PAYT Portal Wiki page.
 
 This wiki is divided in the following topics:
-## [Link](#General Information)
-## [Link](#Authentication Module)
-## [Link](#Tenant Module)
-## [Link](#Web Application)
-## [Link](#Access control)
+## [General Information](https://github.com/life-payt/paytportal/wiki/General-Information)
+## [Authentication Module](https://github.com/life-payt/paytportal/wiki/Authentication-Module)
+## [Tenant Module](https://github.com/life-payt/paytportal/wiki/Tenant-Module)
+## [Web Application](https://github.com/life-payt/paytportal/wiki/Web-Application)
+## [Access Control](https://github.com/life-payt/paytportal/wiki/Access-Control)
