@@ -1,12 +1,12 @@
 For this project Access Control was implemented based on the labelling of the data objects by a classification scheme. This is a practice recommended by the ISO 27001 standard. In our case those labels are: Public, Restricted, Internal and Owner.
 
-Public: anyone can have access to it.
+**Public:** anyone can have access to it.
 
-Restricted: Only authenticated users can access it. In case its role is 'staff', it can only read objects that belong to its county, whether they are their owner or not. In case the operation is 'write', the staff user can only do it as long he is the owner of the object. The other users, 'admins' and 'users' can read and write only if they own the object.
+**Restricted:** Only authenticated users can access it. In case its role is 'staff', it can only read objects that belong to its county, whether they are their owner or not. In case the operation is 'write', the staff user can only do it as long he is the owner of the object. The other users, 'admins' and 'users' can read and write only if they own the object.
 
-Internal: Only system components and administrators have access to these objects.
+**Internal:** Only system components and administrators have access to these objects.
 
-Owner: Only the owner can have 'write' and 'read' access to it.
+**Owner:** Only the owner can have 'write' and 'read' access to it.
 
 #### Access Control Diagram
 
