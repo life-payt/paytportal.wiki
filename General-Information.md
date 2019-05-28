@@ -27,3 +27,9 @@ There is also an interface for managing services, giving the administrator the a
 The management of the access control is also made by the administrator. By default, everything is set to public and after the first start, the administrator shall set the policies for each data object according to each organization's privacy policy. Another option, rather than the administrator to set everything after the first start, is to write all policies to the functions file.
 
 #### Staff Interface
+
+This is the interface designed for the staff members of the municipality, where it is possible to view a list of clients and manage the id cards to access the containers. It also possible to list all PAYT containers and see its usage statistics. Besides the management features it also shows statistics about the PAYT usage and issued bills.
+
+#### User Interface
+
+The User Interface is the most used one, or at least with the most users. Each user will be presented with its own usage statistics per month and bills. It is possible to one user have several addresses.
