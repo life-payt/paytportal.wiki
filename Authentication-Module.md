@@ -11,5 +11,6 @@ In order to prevent excessive login attempts to discover passwords, the authenti
 The database that supports the authentication module is made by the tables: Users, Roles, Services, Customers, Countyadmins, Validation Status, Banned Users, Failed Logins, Policies and Functions.
 
 Here is the diagram of the authentication database.
+![](https://github.com/life-payt/paytportal/blob/master/diagrams/auth_db.png)
 
 
