@@ -13,3 +13,5 @@ Overview of the Web Application, important information regarding its usage and h
 Explanation of the API application and on how to adapt to each use case.
 ### [Access Control](https://github.com/life-payt/paytportal/wiki/Access-Control)
 Explanation on how the Access control works and how it can be adjusted.
+### [Known Issues and solutions](https://github.com/life-payt/paytportal/wiki/Known-Issues)
+Some known issues that have to resolved and the workaround or temporary fix to avoid them.
