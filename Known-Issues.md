@@ -1,0 +1,2 @@
+### RabbitMQ Docker Crashing
+Sometimes the RabbitMQ docker will crash and show a message stating that it could not assign the designated address. The cause has not yet been found, but a way to temporary fix or overcome this issue is to delete the image payt-rabbitmq, rebuild it and start the payt-rabbitmq docker alone, with all the others stopped. Sometimes it takes a bit longer to start and the 40 second Sleep in the script might not be sufficient.
