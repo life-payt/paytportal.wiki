@@ -7,8 +7,6 @@ Some overall insights about advanced configuration and overview over system comp
 Detailed explanation about authentication module and its database.
 ### [Tenant Module](https://github.com/life-payt/paytportal/wiki/Tenant-Module)
 Detailed explanation about tenant module and its database.
-### [Web Application](https://github.com/life-payt/paytportal/wiki/Web-Application)
-Overview of the Web Application, important information regarding its usage and how to update.
 ### [PAYT API](https://github.com/life-payt/paytportal/wiki/API)
 Explanation of the API application and on how to adapt to each use case.
 ### [Access Control](https://github.com/life-payt/paytportal/wiki/Access-Control)
